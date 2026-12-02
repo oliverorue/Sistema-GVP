@@ -4,7 +4,6 @@
 ![Electron](https://img.shields.io/badge/Electron-31-47848F?logo=electron)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
 ![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite)
-![License](https://img.shields.io/badge/License-MIT-yellow)
 
 **Sistema GVP** — Punto de venta para ferreterías. Desktop app offline-first con Electron + React + .NET 9 + SQLite.
 
@@ -169,4 +168,4 @@ tests/                          # .NET unit tests
 
 ## Licencia
 
-Este proyecto está licenciado bajo la licencia MIT. Consulte el archivo [LICENSE](LICENSE) para más detalles.
+© Todos los derechos reservados. El código se publica únicamente como muestra de portafolio; no se autoriza su uso, copia ni distribución sin permiso del autor.
